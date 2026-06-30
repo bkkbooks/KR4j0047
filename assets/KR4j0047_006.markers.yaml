@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR4j0047/bkk/v1/markers/6
+seq: 6
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4j0047_WYG_006-1a01}
+  - {type: 'kr:newline', offset: 7, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl2}
+  - {type: line-break, offset: 7, content: '', id: KR4j0047_WYG_006-1a02}
+  - {type: 'kr:newline', offset: 28, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl3}
+  - {type: line-break, offset: 28, content: '', id: KR4j0047_WYG_006-1a03}
+  - {type: 'kr:newline', offset: 49, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl4}
+  - {type: line-break, offset: 49, content: '', id: KR4j0047_WYG_006-1a04}
+  - {type: 'kr:newline', offset: 70, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl5}
+  - {type: line-break, offset: 70, content: '', id: KR4j0047_WYG_006-1a05}
+  - {type: 'kr:newline', offset: 91, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl6}
+  - {type: line-break, offset: 91, content: '', id: KR4j0047_WYG_006-1a06}
+  - {type: 'kr:newline', offset: 110, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl7}
+  - {type: line-break, offset: 110, content: '', id: KR4j0047_WYG_006-1a07}
+  - {type: 'kr:newline', offset: 131, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl8}
+  - {type: line-break, offset: 131, content: '', id: KR4j0047_WYG_006-1a08}
+  - {type: 'kr:newline', offset: 151, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl9}
+  - {type: page-break, offset: 151, content: '', id: KR4j0047_WYG_006-1b, image: WYG1488/WYG1488-0303b.png}
+  - {type: 'kr:newline', offset: 151, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl10}
+  - {type: line-break, offset: 151, content: '', id: KR4j0047_WYG_006-1b01}
+  - {type: 'kr:newline', offset: 172, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl11}
+  - {type: line-break, offset: 172, content: '', id: KR4j0047_WYG_006-1b02}
+  - {type: 'kr:newline', offset: 183, content: '
+
+      ', id: KR4j0047_krp_006-bkkkrnewl12}
+  back: []
+hash: sha256:a9d56f54d7458dc1beaaa1ad0afa2769b20c47bc809722a1427b9a8a9cc4257f
